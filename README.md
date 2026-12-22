@@ -79,8 +79,15 @@ Method takes input/output folders and list of image names to be processed.
 
 ## Bark Thickness Estimation
 
-Will be updated
+The final algorithm for estimating bark thickness changed.  
 
+Barkthickness was extracted collecting strips of pixels from the center towards the end of the log's radius.  
+Then the "strips of pixels" were stacked and mean of the darker regions calculted to estimate the tickness.  
+
+After getting the thickness in pixels as planned. We decided that in different days cammera distance may not be standard.  
+Hence, thickness in pixels is not accurate.
+
+So, to convert pixel to centimeters (cm) we calculated diameter in pixels. Then calculated pixels per cm to estimate the thickness in cm.
 ![Bark Thickness Estimation Diagram](diagrams/bark_thickness_diagram.png)
 
 
